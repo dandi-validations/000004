@@ -1,0 +1,122 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:06:52,993 [    INFO] Validating 87 files
+2026-12-18 13:07:05,547 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:05,602 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:05,837 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:06,162 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:06,354 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:06,694 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:06,836 [    INFO] [1/87] sub-P47HMH/sub-P47HMH_ses-20140601_obj-vnr1ai_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:06,952 [    INFO] [2/87] sub-P29HMH/sub-P29HMH_ses-20101201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:06,961 [    INFO] [3/87] sub-P47HMH/sub-P47HMH_ses-20140601_obj-idwqk1_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:06,969 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:07,042 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:07:07,522 [    INFO] [4/87] sub-P61CS/sub-P61CS_ses-20190201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:07,597 [    INFO] [5/87] sub-P44CS/sub-P44CS_ses-20160901_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:08,349 [    INFO] [6/87] sub-P48HMH/sub-P48HMH_ses-20141201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:08,650 [    INFO] [7/87] sub-P29CS/sub-P29CS_ses-20131001_obj-1ka9ngw_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:08,664 [    INFO] [8/87] sub-P29CS/sub-P29CS_ses-20131001_obj-r4hf2_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:10,513 [    INFO] [9/87] sub-P32CS/sub-P32CS_ses-20140201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:10,778 [    INFO] [10/87] sub-P37CS/sub-P37CS_ses-20150301_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:11,150 [    INFO] [11/87] sub-P25CS/sub-P25CS_ses-20120901_obj-uhyr63_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:11,157 [    INFO] [12/87] sub-P25CS/sub-P25CS_ses-20120901_obj-1nyxvwf_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:11,641 [    INFO] [13/87] sub-P51HMH/sub-P51HMH_ses-20160201_obj-1hgu6x_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:12,049 [    INFO] [14/87] sub-P53CS/sub-P53CS_ses-20171101_obj-108aqix_ecephys+image.nwb: 12 issues
+2026-12-18 13:07:12,572 [    INFO] [15/87] sub-P51HMH/sub-P51HMH_ses-20160201_obj-14ikvd2_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:13,184 [    INFO] [16/87] sub-P53CS/sub-P53CS_ses-20171101_obj-lj04dr_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:14,336 [    INFO] [17/87] sub-P33CS/sub-P33CS_ses-20140301_obj-1xtqryy_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:14,774 [    INFO] [18/87] sub-P33CS/sub-P33CS_ses-20140301_obj-olcyje_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:14,799 [    INFO] [19/87] sub-P43HMH/sub-P43HMH_ses-20130401_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:14,921 [    INFO] [20/87] sub-P33CS/sub-P33CS_ses-20140301_obj-1ps6q26_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:15,748 [    INFO] [21/87] sub-P28HMH/sub-P28HMH_ses-20100313_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:15,863 [    INFO] [22/87] sub-TWH107/sub-TWH107_ses-20181201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:16,732 [    INFO] [23/87] sub-P38CS/sub-P38CS_ses-20150701_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:17,456 [    INFO] [24/87] sub-P10HMH/sub-P10HMH_ses-20060901_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:18,003 [    INFO] [25/87] sub-P58CS/sub-P58CS_ses-20180701_obj-ia8uyp_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:18,471 [    INFO] [26/87] sub-P58CS/sub-P58CS_ses-20180701_obj-n6u3dz_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:18,769 [    INFO] [27/87] sub-P17HMH/sub-P17HMH_ses-20080501_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:18,785 [    INFO] [28/87] sub-P11HMH/sub-P11HMH_ses-20061101_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:19,624 [    INFO] [29/87] sub-P57CS/sub-P57CS_ses-20180601_obj-12hkdgu_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:19,831 [    INFO] [30/87] sub-P47CS/sub-P47CS_ses-20170201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:20,422 [    INFO] [31/87] sub-P57CS/sub-P57CS_ses-20180601_obj-9ad1o5_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:20,815 [    INFO] [32/87] sub-TWH100/sub-TWH100_ses-20181001_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:21,520 [    INFO] [33/87] sub-P40CS/sub-P40CS_ses-20160101_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:22,379 [    INFO] [34/87] sub-TWH101/sub-TWH101_ses-20181001_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:22,506 [    INFO] [35/87] sub-TWH088/sub-TWH088_ses-20180301_obj-fkumf6_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:22,633 [    INFO] [36/87] sub-TWH088/sub-TWH088_ses-20180301_obj-14chmi4_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:23,318 [    INFO] [37/87] sub-TWH089/sub-TWH089_ses-20180301_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:23,422 [    INFO] [38/87] sub-P34CS/sub-P34CS_ses-20141201_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:24,041 [    INFO] [39/87] sub-P33HMH/sub-P33HMH_ses-20110701_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:25,026 [    INFO] [40/87] sub-P39CS/sub-P39CS_ses-20150801_obj-14vknkz_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:25,532 [    INFO] [41/87] sub-P39CS/sub-P39CS_ses-20150801_obj-14sjqvm_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:25,891 [    INFO] [42/87] sub-TWH103/sub-TWH103_ses-20181101_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:26,079 [    INFO] [43/87] sub-TWH090/sub-TWH090_ses-20180401_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:26,413 [    INFO] [44/87] sub-P56CS/sub-P56CS_ses-20180401_ecephys+image.nwb: 12 issues
+2026-12-18 13:07:27,001 [    INFO] [45/87] sub-P51CS/sub-P51CS_ses-20170701_obj-r8wk_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:27,003 [    INFO] [46/87] sub-P51CS/sub-P51CS_ses-20170701_obj-whpzxi_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:27,542 [    INFO] [47/87] sub-P60CS/sub-P60CS_ses-20181001_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:28,791 [    INFO] [48/87] sub-P24CS/sub-P24CS_ses-20120901_obj-enj8r0_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:29,139 [    INFO] [49/87] sub-P24CS/sub-P24CS_ses-20120901_obj-j6ja42_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:29,201 [    INFO] [50/87] sub-P31CS/sub-P31CS_ses-20140201_ecephys+image.nwb: 12 issues
+2026-12-18 13:07:29,657 [    INFO] [51/87] sub-P49CS/sub-P49CS_ses-20170501_obj-1ft8efg_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:29,921 [    INFO] [52/87] sub-P49CS/sub-P49CS_ses-20170501_obj-1tdxaqk_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:30,956 [    INFO] [53/87] sub-P42HMH/sub-P42HMH_ses-20130301_obj-1ysquep_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:31,293 [    INFO] [54/87] sub-P42HMH/sub-P42HMH_ses-20130301_obj-4rl7w2_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:31,439 [    INFO] [55/87] sub-P14HMH/sub-P14HMH_ses-20070601_obj-1t8wrd5_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:32,460 [    INFO] [56/87] sub-P14HMH/sub-P14HMH_ses-20070601_obj-7studd_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:32,907 [    INFO] [57/87] sub-P9HMH/sub-P9HMH_ses-20060301_obj-2arzt6_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:32,968 [    INFO] [58/87] sub-P44HMH/sub-P44HMH_ses-20000101_ecephys+image.nwb: 12 issues
+2026-12-18 13:07:33,157 [    INFO] [59/87] sub-P9HMH/sub-P9HMH_ses-20060301_obj-1otd1m8_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:33,227 [    INFO] [60/87] sub-P19HMH/sub-P19HMH_ses-20080601_obj-uw5up9_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:34,573 [    INFO] [61/87] sub-P19HMH/sub-P19HMH_ses-20080601_obj-1tmj21e_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:34,946 [    INFO] [62/87] sub-P21HMH/sub-P21HMH_ses-20090101_obj-slgaak_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:35,199 [    INFO] [63/87] sub-P21HMH/sub-P21HMH_ses-20090101_obj-1femyyi_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:35,939 [    INFO] [64/87] sub-P21HMH/sub-P21HMH_ses-20090101_obj-3ljvpn_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:36,684 [    INFO] [65/87] sub-P16HMH/sub-P16HMH_ses-20071001_obj-12ambkj_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:36,728 [    INFO] [66/87] sub-P43CS/sub-P43CS_ses-20161101_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:37,362 [    INFO] [67/87] sub-P16HMH/sub-P16HMH_ses-20071001_obj-1jfnx96_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:37,801 [    INFO] [68/87] sub-P54CS/sub-P54CS_ses-20180101_obj-1vx1a5w_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:38,507 [    INFO] [69/87] sub-P54CS/sub-P54CS_ses-20180101_obj-1ukzk61_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:39,010 [    INFO] [70/87] sub-P31HMH/sub-P31HMH_ses-20110401_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:39,220 [    INFO] [71/87] sub-P54CS/sub-P54CS_ses-20180101_obj-1ru98u8_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:39,255 [    INFO] [72/87] sub-P15HMH/sub-P15HMH_ses-20070901_obj-bdd49u_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:39,965 [    INFO] [73/87] sub-P15HMH/sub-P15HMH_ses-20070901_obj-a5xz9n_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:40,277 [    INFO] [74/87] sub-P55CS/sub-P55CS_ses-20180301_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:41,398 [    INFO] [75/87] sub-P26CS/sub-P26CS_ses-20121201_obj-a9jb4x_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:41,527 [    INFO] [76/87] sub-P26CS/sub-P26CS_ses-20121201_obj-bms1d7_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:42,077 [    INFO] [77/87] sub-P42CS/sub-P42CS_ses-20160801_obj-xl1j7v_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:42,506 [    INFO] [78/87] sub-P42CS/sub-P42CS_ses-20160801_obj-4o8frf_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:43,071 [    INFO] [79/87] sub-P27CS/sub-P27CS_ses-20130101_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:43,095 [    INFO] [80/87] sub-P23HMH/sub-P23HMH_ses-20090201_obj-1k3199e_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:43,283 [    INFO] [81/87] sub-P23HMH/sub-P23HMH_ses-20090201_obj-1tm3w39_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:44,007 [    INFO] [82/87] sub-P23HMH/sub-P23HMH_ses-20090201_obj-q3na3m_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:44,917 [    INFO] [83/87] sub-P62CS/sub-P62CS_ses-20190401_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:45,249 [    INFO] [84/87] sub-P48CS/sub-P48CS_ses-20170301_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:45,522 [    INFO] [85/87] sub-TWH098/sub-TWH098_ses-20180901_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:46,589 [    INFO] [86/87] sub-P27HMH/sub-P27HMH_ses-20100201_ecephys+image.nwb: 12 issues
+2026-12-18 13:07:46,670 [    INFO] [87/87] sub-P18HMH/sub-P18HMH_ses-20080601_ecephys+image.nwb: 11 issues
+2026-12-18 13:07:47,789 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1049
+By severity:
+  ERROR: 787
+  WARNING: 175
+  INFO: 87
+By validator:
+  pynwb: 522
+  nwbinspector: 440
+  dandi: 87
+By standard:
+  NWB: 522
+  N/A: 440
+  DANDI-LAYOUT: 87
+2026-12-18 13:07:47,791 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.06.50Z-4007.log
+2026-12-18 13:07:48,536 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.07.48Z-24423.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
